@@ -1,0 +1,449 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/services/yoga.css' %}">
+{% endblock %}
+
+{% block content %}
+<section class="yoga-hero">
+    <div class="yoga-hero-content">
+        <h1>Йога у СпортЦентрі</h1>
+        <p>Знайдіть гармонію тіла та духу</p>
+    </div>
+</section>
+
+<section class="yoga-benefits">
+    <div class="container">
+        <div class="section-header">
+            <h2>Чому варто обирати йогу?</h2>
+            <p class="section-description">Йога - це не просто фізичні вправи, а цілісний підхід до здоров'я</p>
+        </div>
+
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <span class="material-icons">self_improvement</span>
+                <h3>Гнучкість</h3>
+                <p>Покращуємо рухливість суглобів та еластичність м'язів</p>
+            </div>
+            <div class="benefit-card">
+                <span class="material-icons">psychology</span>
+                <h3>Розслаблення</h3>
+                <p>Знімаємо стрес та напругу повсякденного життя</p>
+            </div>
+            <div class="benefit-card">
+                <span class="material-icons">favorite</span>
+                <h3>Здоров'я</h3>
+                <p>Покращуємо роботу серцево-судинної системи</p>
+            </div>
+            <div class="benefit-card">
+                <span class="material-icons">balance</span>
+                <h3>Рівновага</h3>
+                <p>Розвиваємо координацію та контроль над тілом</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Напрямки йоги -->
+<section class="about-section yoga-directions">
+    <div class="container">
+        <div class="section-header">
+            <h2>Напрямки йоги</h2>
+            <p class="section-description">Оберіть стиль, який вам підходить</p>
+        </div>
+
+        <div class="yoga-grid">
+            <!-- Хатха-йога -->
+            <div class="yoga-card">
+                <div class="yoga-photo-container">
+                    <img src="{% static 'images/services/hatha.jpg' %}" alt="Хатха-йога" class="yoga-photo">
+                </div>
+                <div class="yoga-card-content">
+                    <h3>Хатха-йога</h3>
+                    <p class="yoga-style">Класичний стиль</p>
+                    <div class="yoga-details">
+                        <p>Заняття поєднує асани (пози), дихальні практики (пранаяму) та коротку медитацію.
+                            Покращує гнучкість, силу, поставу та концентрацію.
+                            Практика проходить у спокійному темпі, підходить для початківців та людей
+                            з будь-яким рівнем фізичної підготовки.</p>
+                        <p>Тривалість: 60-90 хв</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Віньяса-флоу -->
+            <div class="yoga-card">
+                <div class="yoga-photo-container">
+                    <img src="{% static 'images/services/vinyasa.jpg' %}" alt="Віньяса-флоу" class="yoga-photo">
+                </div>
+                <div class="yoga-card-content">
+                    <h3>Віньяса-флоу</h3>
+                    <p class="yoga-style">Динамічний стиль</p>
+                    <div class="yoga-details">
+                        <p>Це інтенсивне заняття, де асани поєднані в плавні зв’язки (флоу).
+                            Ритм визначає дихання, а кожен рух синхронізується з вдихом чи видихом.
+                            Розвиває витривалість, гнучкість і силу. Підходить для практикуючих з
+                            середнім та вищим рівнем підготовки.</p>
+                        <p>Тривалість: 60 хв</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Айєнгара -->
+            <div class="yoga-card">
+                <div class="yoga-photo-container">
+                    <img src="{% static 'images/services/iyengar.jpg' %}" alt="Йога Айєнгара" class="yoga-photo">
+                </div>
+                <div class="yoga-card-content">
+                    <h3>Йога Айєнгара</h3>
+                    <p class="yoga-style">Точний метод</p>
+                    <div class="yoga-details">
+                        <p>Заняття з фокусом на правильне виконання асан та використання допоміжних засобів
+                            (блоки, ремені, валики). Ідеально підходить для тих, хто має проблеми з поставою,
+                            травмами чи просто хоче вдосконалити техніку. Високий рівень безпеки.</p>
+                        <p>Тривалість: 90 хв</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Інтегральна йога -->
+            <div class="yoga-card">
+                <div class="yoga-photo-container">
+                    <img src="{% static 'images/services/integral.jpg' %}" alt="Інтегральна йога" class="yoga-photo">
+                </div>
+                <div class="yoga-card-content">
+                    <h3>Інтегральна йога</h3>
+                    <p class="yoga-style">Гармонійний стиль</p>
+                    <div class="yoga-details">
+                        <p>Практика, що об’єднує фізичні вправи (асани),
+                            дихальні техніки та медитацію. Зосереджується на балансі енергії,
+                            внутрішньому спокої та розвитку цілісного підходу до життя.
+                            Підходить для всіх рівнів — особливо тим, хто прагне глибшого занурення в йогу.</p>
+                        <p>Тривалість: 75 хв</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="yoga-schedule">
+    <div class="container">
+        <div class="section-header">
+            <h2>Розклад занять</h2>
+            <p class="section-description">Оберіть зручний для вас час</p>
+        </div>
+
+        <div class="schedule-tabs">
+            <div class="tab active" data-day="monday">Понеділок</div>
+            <div class="tab" data-day="tuesday">Вівторок</div>
+            <div class="tab" data-day="wednesday">Середа</div>
+            <div class="tab" data-day="thursday">Четвер</div>
+            <div class="tab" data-day="friday">П'ятниця</div>
+            <div class="tab" data-day="saturday">Субота</div>
+        </div>
+
+        <!-- Понеділок -->
+        <div class="schedule-content active" id="monday">
+            <div class="schedule-item">
+                <div class="time">08:00 - 09:00</div>
+                <div class="class-info">
+                    <h4>Хатха-йога</h4>
+                    <p>Шевченко Андрій</p>
+                </div>
+                <a href="{% url 'services:booking' %}" class="signup-btn">Записатися</a>
+            </div>
+            <div class="schedule-item">
+                <div class="time">10:00 - 11:30</div>
+                <div class="class-info">
+                    <h4>Йога Айєнгара</h4>
+                    <p>Шевченко Андрій</p>
+                </div>
+                <a href="{% url 'services:booking' %}" class="signup-btn">Записатися</a>
+            </div>
+            <div class="schedule-item">
+                <div class="time">18:00 - 19:00</div>
+                <div class="class-info">
+                    <h4>Віньяса-флоу</h4>
+                    <p>Шевченко Андрій</p>
+                </div>
+                <a href="{% url 'services:booking' %}" class="signup-btn">Записатися</a>
+            </div>
+            <div class="schedule-item">
+                <div class="time">20:00 - 21:00</div>
+                <div class="class-info">
+                    <h4>Інтегральна йога</h4>
+                    <p>Шевченко Андрій</p>
+                </div>
+                <a href="{% url 'services:booking' %}" class="signup-btn">Записатися</a>
+            </div>
+        </div>
+
+        <!-- Вівторок -->
+        <div class="schedule-content" id="tuesday">
+            <div class="schedule-item">
+                <div class="time">08:00 - 09:00</div>
+                <div class="class-info">
+                    <h4>Віньяса-флоу</h4>
+                    <p>Шевченко Андрій</p>
+                </div>
+                <a href="{% url 'services:booking' %}" class="signup-btn">Записатися</a>
+            </div>
+            <div class="schedule-item">
+                <div class="time">11:00 - 12:00</div>
+                <div class="class-info">
+                    <h4>Віньяса-флоу</h4>
+                    <p>Шевченко Андрій</p>
+                </div>
+                <a href="{% url 'services:booking' %}" class="signup-btn">Записатися</a>
+            </div>
+            <div class="schedule-item">
+                <div class="time">18:00 - 19:30</div>
+                <div class="class-info">
+                    <h4>Йога Айєнгара</h4>
+                    <p>Шевченко Андрій</p>
+                </div>
+                <a href="{% url 'services:booking' %}" class="signup-btn">Записатися</a>
+            </div>
+            <div class="schedule-item">
+                <div class="time">20:00 - 21:00</div>
+                <div class="class-info">
+                    <h4>Інтегральна йога</h4>
+                    <p>Шевченко Андрій</p>
+                </div>
+                <a href="{% url 'services:booking' %}" class="signup-btn">Записатися</a>
+            </div>
+        </div>
+
+        <!-- Середа -->
+        <div class="schedule-content" id="wednesday">
+            <div class="schedule-item">
+                <div class="time">08:00 - 09:00</div>
+                <div class="class-info">
+                    <h4>Хатха-йога</h4>
+                    <p>Шевченко Андрій</p>
+                </div>
+                <a href="{% url 'services:booking' %}" class="signup-btn">Записатися</a>
+            </div>
+            <div class="schedule-item">
+                <div class="time">10:00 - 11:15</div>
+                <div class="class-info">
+                    <h4>Інтегральна йога</h4>
+                    <p>Шевченко Андрій</p>
+                </div>
+                <a href="{% url 'services:booking' %}" class="signup-btn">Записатися</a>
+            </div>
+            <div class="schedule-item">
+                <div class="time">18:00 - 19:00</div>
+                <div class="class-info">
+                    <h4>Віньяса-флоу</h4>
+                    <p>Шевченко Андрій</p>
+                </div>
+                <a href="{% url 'services:booking' %}" class="signup-btn">Записатися</a>
+            </div>
+            <div class="schedule-item">
+                <div class="time">19:30 - 21:00</div>
+                <div class="class-info">
+                    <h4>Йога Айєнгара</h4>
+                    <p>Шевченко Андрій</p>
+                </div>
+                <a href="{% url 'services:booking' %}" class="signup-btn">Записатися</a>
+            </div>
+        </div>
+
+        <!-- Четвер -->
+        <div class="schedule-content" id="thursday">
+            <div class="schedule-item">
+                <div class="time">08:00 - 09:00</div>
+                <div class="class-info">
+                    <h4>Хатха-йога</h4>
+                    <p>Шевченко Андрій</p>
+                </div>
+                <a href="{% url 'services:booking' %}" class="signup-btn">Записатися</a>
+            </div>
+            <div class="schedule-item">
+                <div class="time">10:00 - 11:00</div>
+                <div class="class-info">
+                    <h4>Віньяса-флоу</h4>
+                    <p>Шевченко Андрій</p>
+                </div>
+                <a href="{% url 'services:booking' %}" class="signup-btn">Записатися</a>
+            </div>
+            <div class="schedule-item">
+                <div class="time">18:00 - 19:00</div>
+                <div class="class-info">
+                    <h4>Хатха-йога</h4>
+                    <p>Шевченко Андрій</p>
+                </div>
+                <a href="{% url 'services:booking' %}" class="signup-btn">Записатися</a>
+            </div>
+            <div class="schedule-item">
+                <div class="time">20:00 - 21:00</div>
+                <div class="class-info">
+                    <h4>Інтегральна йога</h4>
+                    <p>Шевченко Андрій</p>
+                </div>
+                <a href="{% url 'services:booking' %}" class="signup-btn">Записатися</a>
+            </div>
+        </div>
+
+        <!-- П'ятниця -->
+        <div class="schedule-content" id="friday">
+            <div class="schedule-item">
+                <div class="time">08:00 - 09:00</div>
+                <div class="class-info">
+                    <h4>Інтегральна йога</h4>
+                    <p>Шевченко Андрій</p>
+                </div>
+                <a href="{% url 'services:booking' %}" class="signup-btn">Записатися</a>
+            </div>
+            <div class="schedule-item">
+                <div class="time">11:00 - 12:30</div>
+                <div class="class-info">
+                    <h4>Йога Айєнгара</h4>
+                    <p>Шевченко Андрій</p>
+                </div>
+                <a href="{% url 'services:booking' %}" class="signup-btn">Записатися</a>
+            </div>
+            <div class="schedule-item">
+                <div class="time">18:00 - 19:00</div>
+                <div class="class-info">
+                    <h4>Віньяса-флоу</h4>
+                    <p>Шевченко Андрій</p>
+                </div>
+                <a href="{% url 'services:booking' %}" class="signup-btn">Записатися</a>
+            </div>
+            <div class="schedule-item">
+                <div class="time">19:30 - 20:30</div>
+                <div class="class-info">
+                    <h4>Хатха-йога</h4>
+                    <p>Шевченко Андрій</p>
+                </div>
+                <a href="{% url 'services:booking' %}" class="signup-btn">Записатися</a>
+            </div>
+        </div>
+
+        <!-- Субота -->
+        <div class="schedule-content" id="saturday">
+            <div class="schedule-item">
+                <div class="time">09:00 - 10:00</div>
+                <div class="class-info">
+                    <h4>Хатха-йога</h4>
+                    <p>Шевченко Андрій</p>
+                </div>
+                <a href="{% url 'services:booking' %}" class="signup-btn">Записатися</a>
+            </div>
+            <div class="schedule-item">
+                <div class="time">10:30 - 12:00</div>
+                <div class="class-info">
+                    <h4>Йога Айєнгара</h4>
+                    <p>Шевченко Андрій</p>
+                </div>
+                <a href="{% url 'services:booking' %}" class="signup-btn">Записатися</a>
+            </div>
+            <div class="schedule-item">
+                <div class="time">13:00 - 14:00</div>
+                <div class="class-info">
+                    <h4>Інтегральна йога</h4>
+                    <p>Шевченко Андрій</p>
+                </div>
+                <a href="{% url 'services:booking' %}" class="signup-btn">Записатися</a>
+            </div>
+            <div class="schedule-item">
+                <div class="time">17:00 - 18:00</div>
+                <div class="class-info">
+                    <h4>Віньяса-флоу</h4>
+                    <p>Шевченко Андрій</p>
+                </div>
+                <a href="{% url 'services:booking' %}" class="signup-btn">Записатися</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="yoga-pricing-section">
+  <div class="container">
+    <div class="section-header">
+      <h2>Вартість занять</h2>
+      <p class="section-description">Оберіть найкращий формат занять</p>
+    </div>
+
+    <!-- Групові заняття - разові -->
+    <h3>Групові заняття — Разові</h3>
+    <div class="pricing-table">
+      <table>
+        <thead>
+          <tr>
+            <th>Категорія</th>
+            <th>Ціна</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Дорослі</td><td>250 грн</td></tr>
+          <tr><td>Студенти</td><td>200 грн</td></tr>
+          <tr><td>Діти (7–13 років)</td><td>150 грн</td></tr>
+          <tr><td>Пенсіонери</td><td>175 грн</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Групові заняття - абонементи -->
+    <h3>Групові заняття — Абонементи</h3>
+    <div class="pricing-table">
+      <table>
+        <thead>
+          <tr>
+            <th>Тип абонемента</th>
+            <th>Ціна</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>4 заняття</td><td>790 грн</td></tr>
+          <tr><td>8 занять</td><td>1100 грн</td></tr>
+          <tr><td>12 занять</td><td>1500 грн</td></tr>
+          <tr><td>Безліміт (1 місяць)</td><td>2200 грн</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Індивідуальні заняття -->
+    <h3>Індивідуальні заняття</h3>
+    <div class="pricing-table">
+      <table>
+        <thead>
+          <tr>
+            <th>Категорія</th>
+            <th>Ціна</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Дорослі (1 заняття)</td><td>400 грн</td></tr>
+          <tr><td>Пенсіонери / Студенти</td><td>320 грн</td></tr>
+          <tr><td>8 занять</td><td>2800 грн</td></tr>
+          <tr><td>12 занять</td><td>3900 грн</td></tr>
+          <tr><td>Персональна програма</td><td>600 грн</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+</section>
+
+<section class="yoga-requirements">
+    <div class="container">
+        <div class="requirements-container">
+            <h3 class="requirements-title">Важлива інформація</h3>
+            <ul class="requirements-list">
+                <li>Абонементи дійсні 30 днів з моменту активації</li>
+                <li>Заняття не переносяться на наступний місяць</li>
+                <li>При собі необхідно мати килимок або орендувати на місці (50 грн)</li>
+                <li>Перед першим заняттям обов'язкова консультація з інструктором</li>
+                <li>Усі заняття проводяться за попереднім записом</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<script src="{% static 'js/services/yoga.js' %}"></script>
+{% endblock %}

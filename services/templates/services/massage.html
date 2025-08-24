@@ -1,0 +1,221 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/services/massage.css' %}">
+{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="massage-hero">
+    <div class="massage-hero-content">
+        <h1>Масажні послуги</h1>
+        <p>Відновлення тіла та розслаблення розуму</p>
+    </div>
+</section>
+
+<!-- Benefits Section -->
+<section class="massage-benefits">
+    <div class="container">
+        <div class="section-header">
+            <h2>Чому варто обрати наш масаж?</h2>
+            <p class="section-description">Професійний підхід для вашого комфорту</p>
+        </div>
+
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <span class="material-icons">medical_services</span>
+                </div>
+                <h3>Професіонали</h3>
+                <p>Масажисти з медичною освітою та досвідом від 5 років</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <span class="material-icons">spa</span>
+                </div>
+                <h3>Релаксація</h3>
+                <p>Повне зняття напруги м'язів та стресу</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <span class="material-icons">eco</span>
+                </div>
+                <h3>Натуральні олії</h3>
+                <p>Використовуємо преміум олії для масажу</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">
+                    <span class="material-icons">health_and_safety</span>
+                </div>
+                <h3>Індивідуальний підхід</h3>
+                <p>Програма підбирається під ваші потреби</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Types Section -->
+<section class="massage-types">
+    <div class="container">
+        <div class="section-header">
+            <h2>Види масажу</h2>
+            <p class="section-description">Оберіть ідеальний варіант для себе</p>
+        </div>
+
+        <div class="types-grid">
+            <!-- Класичний масаж -->
+            <div class="type-card">
+                <div class="type-photo-container">
+                    <img src="{% static 'images/services/classic-massage.jpg' %}" alt="Класичний масаж" class="type-photo">
+                </div>
+                <div class="type-card-content">
+                    <h3>Класичний масаж</h3>
+                    <p class="type-style">Відновлювальний</p>
+                    <div class="type-details">
+                        <p><span class="material-icons">schedule</span> 60/90 хв</p>
+                        <p><span class="material-icons">scatter_plot</span> Всього тіла</p>
+                        <p><span class="material-icons">star</span> Для розслаблення</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Лікувальний масаж -->
+            <div class="type-card">
+                <div class="type-photo-container">
+                    <img src="{% static 'images/services/medical-massage.jpg' %}" alt="Лікувальний масаж" class="type-photo">
+                </div>
+                <div class="type-card-content">
+                    <h3>Лікувальний масаж</h3>
+                    <p class="type-style">Терапевтичний</p>
+                    <div class="type-details">
+                        <p><span class="material-icons">schedule</span> 60 хв</p>
+                        <p><span class="material-icons">scatter_plot</span> Проблемні зони</p>
+                        <p><span class="material-icons">star</span> При болях у спині</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Антицелюлітний масаж -->
+            <div class="type-card">
+                <div class="type-photo-container">
+                    <img src="{% static 'images/services/anticellulite.jpg' %}" alt="Антицелюлітний масаж" class="type-photo">
+                </div>
+                <div class="type-card-content">
+                    <h3>Антицелюлітний масаж</h3>
+                    <p class="type-style">Корегуючий</p>
+                    <div class="type-details">
+                        <p><span class="material-icons">schedule</span> 60 хв</p>
+                        <p><span class="material-icons">scatter_plot</span> Ноги/Сідниці</p>
+                        <p><span class="material-icons">star</span> Курс 10 сеансів</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Релакс масаж -->
+            <div class="type-card">
+                <div class="type-photo-container">
+                    <img src="{% static 'images/services/relax-massage.jpg' %}" alt="Релакс масаж" class="type-photo">
+                </div>
+                <div class="type-card-content">
+                    <h3>Релакс масаж</h3>
+                    <p class="type-style">Розслаблюючий</p>
+                    <div class="type-details">
+                        <p><span class="material-icons">schedule</span> 90 хв</p>
+                        <p><span class="material-icons">scatter_plot</span> Всього тіла</p>
+                        <p><span class="material-icons">star</span> Ароматерапія</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Pricing Section -->
+<section class="massage-pricing-section">
+  <div class="container">
+    <div class="section-header">
+      <h2>Вартість послуг</h2>
+      <p class="section-description">Оберіть зручний формат відвідування</p>
+    </div>
+
+    <div class="pricing-table">
+      <h3>Разові сеанси</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Тип масажу</th>
+            <th>Ціна</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Класичний (60 хв)</td>
+            <td>600 грн</td>
+          </tr>
+          <tr>
+            <td>Класичний (90 хв)</td>
+            <td>850 грн</td>
+          </tr>
+          <tr>
+            <td>Лікувальний</td>
+            <td>700 грн</td>
+          </tr>
+          <tr>
+            <td>Антицелюлітний масаж</td>
+            <td>750 грн</td>
+          </tr>
+          <tr>
+            <td>Релакс масаж</td>
+            <td>700 грн</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="pricing-table">
+      <h3>Абонементи</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Пакет</th>
+            <th>Ціна</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>5 сеансів</td>
+            <td>2750 грн</td>
+          </tr>
+          <tr>
+            <td>10 сеансів</td>
+            <td>5000 грн</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+
+<!-- Requirements Section -->
+<section class="massage-requirements">
+    <div class="container">
+        <div class="massage-requirements-container">
+            <h3 class="massage-requirements-title">Важлива інформація</h3>
+            <ul class="massage-requirements-list">
+                <li>Сеанси проводяться лише за попереднім записом</li>
+                <li>Перед першим візитом проконсультуйтесь з масажистом</li>
+                <li>Не рекомендовано приходити на повний шлунок</li>
+                <li>У разі хронічних захворювань — повідомте адміністрацію</li>
+                <li>Масаж не проводиться при гострих запаленнях та лихоманці</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="{% static 'js/services/massage.js' %}"></script>
+{% endblock %}
